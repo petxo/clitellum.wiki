@@ -12,4 +12,4 @@ Para el correcto funcionamiento de clitellum hay que instalar los siguientes paq
 
 Tan solo hay que descargar la ultima release de clitellum e instalar el paquete python:
 
-    $ easy_install clitellum-x.x.x-2.7
+    $ easy_install clitellum-2.2.0-py2.7.egg
