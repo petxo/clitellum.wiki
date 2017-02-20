@@ -7,3 +7,9 @@ Para el correcto funcionamiento de clitellum hay que instalar los siguientes paq
     $ sudo pip install pyyaml
     $ sudo pip install fluidity-sm
     $ sudo pip install zmq
+
+# Instalación
+
+Tan solo hay que descargar la ultima release de clitellum e instalar el paquete python:
+
+    $ easy_install clitellum-x.x.x-2.7
