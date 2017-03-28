@@ -3,7 +3,7 @@ Para el correcto funcionamiento de clitellum hay que instalar los siguientes paq
 
     $ sudo pip install config
     $ sudo pip install pymongo
-    $ sudo pip install amqp
+    $ sudo pip install pika
     $ sudo pip install pyyaml
     $ sudo pip install fluidity-sm
     $ sudo pip install zmq
